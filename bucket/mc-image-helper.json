@@ -1,9 +1,9 @@
 {
-    "version": "1.83.1",
-    "url": "https://github.com/itzg/mc-image-helper/releases/download/1.83.1/mc-image-helper-1.83.1.zip",
-    "hash": "sha256:36e2d4e4421f093262a804a4abbfe1fc7626233235ac3c6e7faadd14af3e4cd5",
+    "version": "1.84.0",
+    "url": "https://github.com/itzg/mc-image-helper/releases/download/1.84.0/mc-image-helper-1.84.0.zip",
+    "hash": "sha256:03a3a88dfef8ea2d23aa4093193bba151b52efaef73137f0ba72841351afab45",
     "bin": "bin/mc-image-helper.bat",
-    "extract_dir": "mc-image-helper-1.83.1",
+    "extract_dir": "mc-image-helper-1.84.0",
     "suggest": {
         "JRE": [
             "java/temurin-lts-jre"
